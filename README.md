@@ -2,11 +2,11 @@
 
 **Estudiante de Ingeniería de Sistemas Computacionales | Computer Systems Engineering Student**
 
-Soy estudiante de Ingeniería de Sistemas Computacionales en Perú. Actualmente estoy construyendo una base técnica sólida mediante el aprendizaje práctico de redes, sistemas operativos y ciberseguridad defensiva.
+Soy estudiante de octavo ciclo de Ingeniería de Sistemas Computacionales de la universidad privada del norte(UPN) en Perú. Actualmente estoy construyendo una base técnica sólida mediante el aprendizaje práctico de redes, sistemas operativos y ciberseguridad defensiva.
 
 Mi objetivo es desarrollar proyectos reproducibles, comprender las tecnologías desde sus fundamentos y documentar honestamente cada etapa de mi aprendizaje.
 
-I am a Computer Systems Engineering student in Peru. I am building a strong technical foundation through hands-on learning in networking, operating systems, and defensive cybersecurity.
+I'm currently in my 8th term of Computer Systems Engineering at Universidad Privada del Norte (UPN) in Peru. I am building a strong technical foundation through hands-on learning in networking, operating systems, and defensive cybersecurity.
 
 My goal is to develop reproducible projects, understand technologies from their fundamentals, and honestly document every stage of my learning journey.
 
