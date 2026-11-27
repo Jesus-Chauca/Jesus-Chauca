@@ -2,11 +2,11 @@
 
 **Estudiante de Ingeniería de Sistemas Computacionales | Computer Systems Engineering Student**
 
-Soy estudiante de octavo ciclo de Ingeniería de Sistemas Computacionales de la universidad privada del norte(UPN) en Perú. Actualmente estoy construyendo una base técnica sólida mediante el aprendizaje práctico de redes, sistemas operativos y ciberseguridad defensiva.
+Soy estudiante de octavo ciclo de Ingeniería de Sistemas Computacionales de la Universidad Privada del Norte (UPN) en Perú. Actualmente estoy construyendo una base técnica sólida mediante el aprendizaje práctico de redes, sistemas operativos y ciberseguridad defensiva.
 
 Mi objetivo es desarrollar proyectos reproducibles, comprender las tecnologías desde sus fundamentos y documentar honestamente cada etapa de mi aprendizaje.
 
-I'm currently in my 8th term of Computer Systems Engineering at Universidad Privada del Norte (UPN) in Peru. I am building a strong technical foundation through hands-on learning in networking, operating systems, and defensive cybersecurity.
+I'm currently in my eighth academic term of Computer Systems Engineering at Universidad Privada del Norte (UPN) in Peru. I am building a strong technical foundation through hands-on learning in networking, operating systems, and defensive cybersecurity.
 
 My goal is to develop reproducible projects, understand technologies from their fundamentals, and honestly document every stage of my learning journey.
 
@@ -50,4 +50,4 @@ Building foundational knowledge in networking, Linux, Windows, Git/GitHub, and t
 - Inglés técnico: aprendizaje progresivo.
 
 - Spanish: primary learning and documentation language.
-- Technical English: progressively developing.
+- Technical English: gradually developing.
